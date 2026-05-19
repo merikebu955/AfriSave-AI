@@ -1,0 +1,6 @@
+{
+  "name": "AFRICASAVA AI",
+  "description": "A smart African economic solution ecosystem powering Africa through Artificial Intelligence. Features smart education, agriculture, healthcare, digital banking, and government AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["AI Economic Intelligence", "Smart Education", "AI Agriculture", "AI Healthcare", "Digital Banking"]
+}
